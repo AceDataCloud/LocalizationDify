@@ -1,0 +1,28 @@
+identity:
+  author: acedatacloud
+  name: ace_localization
+  label:
+    en_US: Ace Localization
+    zh_Hans: Ace 本地化翻译
+  description:
+    en_US: Translate text and JSON localization messages with placeholder validation.
+    zh_Hans: 翻译文本和 JSON 本地化内容并验证占位符。
+  icon: icon.svg
+  tags:
+    - productivity
+credentials_for_provider:
+  acedata_bearer_token:
+    type: secret-input
+    required: true
+    label:
+      en_US: Ace Data Cloud General application API key
+      zh_Hans: Ace Data Cloud 通用应用 API Key
+    help:
+      en_US: Use a General application key with Localization and read-only model catalog access.
+      zh_Hans: 请使用可访问本地化翻译和只读模型目录的通用应用 Key。
+    url: https://platform.acedata.cloud/console/applications?utm_source=dify&utm_medium=referral&utm_campaign=evergreen
+extra:
+  python:
+    source: provider/ace_localization.py
+tools:
+  - tools/localize.yaml
