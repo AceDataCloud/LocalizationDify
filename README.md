@@ -5,7 +5,7 @@ Translate text or a nested JSON locale file in a Dify Workflow. The JSON mode re
 ## Setup
 
 1. Install Ace Localization in a Dify workspace. For a local `.difypkg`, use your workspace's authorized local package settings.
-2. In **Tools → Ace Localization**, authorize a General application key that can use Localization and the read-only model catalog. Dify checks the key through the model catalog. [Ace Data Cloud applications](https://platform.acedata.cloud/console/applications?utm_source=dify&utm_medium=referral&utm_campaign=evergreen)
+2. In **Tools → Ace Localization**, authorize a General application key that can use Localization and the read-only model catalog. Dify checks the key through the model catalog. [Ace Data Cloud applications](https://platform.acedata.cloud/console/applications?utm_source=dify&utm_medium=referral&utm_campaign=evergreen) On the **General Application** card, if no key is shown, select **Create API Key**, then copy the key shown. For a separate key, use **Manage Keys → Create**.
 3. Import the [text example](https://github.com/AceDataCloud/LocalizationDify/blob/main/examples/localize-text.dify.yml) or [nested JSON example](https://github.com/AceDataCloud/LocalizationDify/blob/main/examples/localize-json.dify.yml). Choose the target locale and the input format in the Localize node. You can also add the tool to an existing Workflow and bind `localized_content` and `locale` to downstream nodes.
 4. Run the workflow once. This sends one request to the Beta Localization API using your application key. Review usage and pricing in your Ace Data Cloud console. [Localization request guide](https://platform.acedata.cloud/documents/localization/translate)
 
