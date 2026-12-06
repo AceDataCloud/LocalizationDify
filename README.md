@@ -1,5 +1,7 @@
 # Ace Localization for Dify
 
+> **Retired standalone Dify plugin.** Standalone Dify development and new submissions have ended. Existing installations can continue using the original plugin. The last author package is [v0.1.1](https://github.com/AceDataCloud/LocalizationDify/releases/tag/v0.1.1) and remains available for workspaces that allow local installation. For new workflows, use the documented Localization API where the workspace supports HTTP requests. Preserve placeholders and match the existing output shape before switching.
+
 Translate text or a nested JSON locale file in a Dify Workflow. The JSON mode returns a JSON string containing the original object and array structure, keys, numbers, booleans and nulls. The tool checks supported placeholders before it returns translated text.
 
 ## Setup
